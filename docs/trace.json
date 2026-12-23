@@ -1,0 +1,108 @@
+{
+  "generatedAt": "2026-12-23T10:24:25.770Z",
+  "environment": "Hardhat 3 local FHEVM mock (chainId 31337) with @fhevm/solidity ^0.14.9 & @fhevm/hardhat-plugin-v3 ^0.14.1",
+  "contractAddressLocal": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "settlementTokenBscTestnet": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+  "actors": {
+    "employer": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "alice": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+    "bob": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+    "auditor": "0x90f79bf6eb2c4f870365e785982e1f101e93b906"
+  },
+  "ciphertextHandles": {
+    "treasuryBalance": "0x59a60216e81df74a334a4c935799116356c88a931fff0000000000007a690500",
+    "lastCycleBurn": "0x80e2f1f652f67db9f40c4b4adbef18ee66325c8512ff0000000000007a690500",
+    "totalDisbursed": "0x2c213f9875ba245b2deb4a2a4612427dc7393e9901ff0000000000007a690500",
+    "aliceSalary": "0x6da079b60c39005d436a3d4bc29e1b112d22191cfb000000000000007a690500",
+    "aliceClaimable": "0x8bccfc5bbc805d2824bb739d8877a06d379454e8b2ff0000000000007a690500",
+    "aliceTotalPaid": "0x23e7411bd56425f635e5a91c467f31591a37f57a38ff0000000000007a690500",
+    "bobSalary": "0xf9ea7c705d365b5886d5e2a87ca25c8e9a6eb96356000000000000007a690500",
+    "bobClaimable": "0x1c2fa9f4ae8f0c5f56ee7a20cf17c0550bfe43e23aff0000000000007a690500"
+  },
+  "aclMatrix": {
+    "employer": {
+      "treasuryBalance": {
+        "allowed": true,
+        "clearUsdc": 33800
+      },
+      "lastCycleBurn": {
+        "allowed": true,
+        "clearUsdc": 14700
+      },
+      "totalDisbursed": {
+        "allowed": true,
+        "clearUsdc": 16200
+      },
+      "aliceSalary": {
+        "allowed": true,
+        "clearUsdc": 6500
+      },
+      "bobSalary": {
+        "allowed": true,
+        "clearUsdc": 8200
+      }
+    },
+    "alice": {
+      "treasuryBalance": {
+        "allowed": false,
+        "clearUsdc": null
+      },
+      "aliceSalary": {
+        "allowed": true,
+        "clearUsdc": 6500
+      },
+      "aliceClaimable": {
+        "allowed": true,
+        "clearUsdc": 5000
+      },
+      "aliceTotalPaid": {
+        "allowed": true,
+        "clearUsdc": 3000
+      },
+      "bobSalary": {
+        "allowed": false,
+        "clearUsdc": null
+      }
+    },
+    "bob": {
+      "treasuryBalance": {
+        "allowed": false,
+        "clearUsdc": null
+      },
+      "aliceSalary": {
+        "allowed": false,
+        "clearUsdc": null
+      },
+      "bobSalary": {
+        "allowed": true,
+        "clearUsdc": 8200
+      },
+      "bobClaimable": {
+        "allowed": true,
+        "clearUsdc": 8200
+      }
+    },
+    "auditor": {
+      "treasuryBalance": {
+        "allowed": true,
+        "clearUsdc": 33800
+      },
+      "lastCycleBurn": {
+        "allowed": true,
+        "clearUsdc": 14700
+      },
+      "totalDisbursed": {
+        "allowed": true,
+        "clearUsdc": 16200
+      },
+      "aliceSalary": {
+        "allowed": false,
+        "clearUsdc": null
+      },
+      "bobSalary": {
+        "allowed": false,
+        "clearUsdc": null
+      }
+    }
+  }
+}
